@@ -1,0 +1,29 @@
+name: Report a correction
+description: Flag a math error, unclear wording, or a broken image in a Daily Quest.
+title: "[Correction] "
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Quest date or link
+      placeholder: December 27, 2026
+    validations:
+      required: true
+  - type: dropdown
+    id: location
+    attributes:
+      label: Where did you find the issue?
+      options:
+        - Question
+        - Worked solution
+        - Image or link
+        - Topic index or archive
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What should we check?
+      description: Point to a specific step, expression, or link. Include your proposed correction if you have one.
+    validations:
+      required: true
