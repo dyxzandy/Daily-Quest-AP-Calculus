@@ -10,7 +10,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 |:--|:--|--:|
 | 1 | [Limits and continuity](#1-limits-and-continuity) | 26 |
 | 2 | [Derivative fundamentals](#2-derivative-fundamentals) | 49 |
-| 3 | [Composite, implicit and inverse functions](#3-composite-implicit-and-inverse-functions) | 43 |
+| 3 | [Composite, implicit and inverse functions](#3-composite-implicit-and-inverse-functions) | 44 |
 | 4 | [Derivatives in context](#4-derivatives-in-context) | 44 |
 | 5 | [Analyzing functions](#5-analyzing-functions) | 69 |
 | 6 | [Integration and accumulation](#6-integration-and-accumulation) | 136 |
@@ -97,6 +97,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | Topic | Course | Practice dates |
 |:--|:--|:--|
 | Inverse functions | AB | [Aug 8, 2025](2025/08/25_08_08.md) · [Jan 14, 2026](2026/01/26_01_14.md) · [May 8, 2026](2026/05/26_05_08.md) · [Oct 6, 2026](2026/10/26_10_06.md) |
+| Inverse functions and the chain rule | AB | [Dec 29, 2026](2026/12/26_12_29.md) |
 | Rates at an inverse input | AB | [Feb 8, 2025](2025/02/25_02_08.md) · [Jul 12, 2025](2025/07/25_07_12.md) · [Sep 7, 2025](2025/09/25_09_07.md) · [Nov 8, 2025](2025/11/25_11_08.md) · [Apr 25, 2026](2026/04/26_04_25.md) · [Jul 3, 2026](2026/07/26_07_03.md) · [Aug 29, 2026](2026/08/26_08_29.md) |
 | Inverse trigonometric derivatives | AB | [Mar 31, 2025](2025/03/25_03_31.md) · [Feb 24, 2026](2026/02/26_02_24.md) · [Aug 19, 2026](2026/08/26_08_19.md) |
 
