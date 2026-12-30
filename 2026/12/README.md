@@ -36,4 +36,5 @@ Choose a **date** to practise with the solution hidden, or select a question or 
 | [Dec 26](26_12_26.md) | BC | **Boxing Day** · Logistic growth and separation of variables | [Free response](26_12_26_question.png) | [View solution](26_12_26_solution.png) |
 | [Dec 27](26_12_27.md) | AB | Volume with semicircular cross sections | [Multiple choice](26_12_27_question.png) | [View solution](26_12_27_solution.png) |
 | [Dec 28](26_12_28.md) | BC | Alternating series error bound | [Free response](26_12_28_question.png) | [View solution](26_12_28_solution.png) |
-| [Dec 29](26_12_29.md) | AB | Inverse functions and the chain rule | [Multiple choice](26_12_29_question.png) | Due Dec 30 |
+| [Dec 29](26_12_29.md) | AB | Inverse functions and the chain rule | [Multiple choice](26_12_29_question.png) | [View solution](26_12_29_solution.png) |
+| [Dec 30](26_12_30.md) | BC | Area and maximum vertical chord of a parametric loop | [Free response](26_12_30_question.png) | Due Dec 31 |

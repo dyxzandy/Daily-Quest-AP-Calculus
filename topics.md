@@ -16,7 +16,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | 6 | [Integration and accumulation](#6-integration-and-accumulation) | 136 |
 | 7 | [Differential equations](#7-differential-equations) | 53 |
 | 8 | [Applications of integration](#8-applications-of-integration) | 72 |
-| 9 | [Parametric curves, vectors and polar coordinates](#9-parametric-curves-vectors-and-polar-coordinates) | 85 |
+| 9 | [Parametric curves, vectors and polar coordinates](#9-parametric-curves-vectors-and-polar-coordinates) | 86 |
 | 10 | [Infinite sequences and series](#10-infinite-sequences-and-series) | 115 |
 
 ## 1. Limits and continuity
@@ -335,7 +335,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | Vertical tangents | BC | [Mar 25, 2025](2025/03/25_03_25.md) · [Oct 21, 2025](2025/10/25_10_21.md) · [Apr 15, 2026](2026/04/26_04_15.md) · [Oct 9, 2026](2026/10/26_10_09.md) |
 | Parametric concavity | BC | [Aug 3, 2025](2025/08/25_08_03.md) · [Jan 30, 2026](2026/01/26_01_30.md) · [Aug 25, 2026](2026/08/26_08_25.md) · [Oct 21, 2026](2026/10/26_10_21.md) |
 | Parametric self-intersection | BC | [Jun 11, 2025](2025/06/25_06_11.md) · [Sep 15, 2025](2025/09/25_09_15.md) · [Jun 22, 2026](2026/06/26_06_22.md) · [Sep 15, 2026](2026/09/26_09_15.md) |
-| Parametric area | BC | [Jul 9, 2025](2025/07/25_07_09.md) · [Feb 18, 2026](2026/02/26_02_18.md) · [Apr 8, 2026](2026/04/26_04_08.md) · [Dec 8, 2026](2026/12/26_12_08.md) |
+| Parametric area | BC | [Jul 9, 2025](2025/07/25_07_09.md) · [Feb 18, 2026](2026/02/26_02_18.md) · [Apr 8, 2026](2026/04/26_04_08.md) · [Dec 8, 2026](2026/12/26_12_08.md) · [Dec 30, 2026](2026/12/26_12_30.md) |
 | Arc length | BC | [Aug 13, 2025](2025/08/25_08_13.md) · [Jan 16, 2026](2026/01/26_01_16.md) · [Mar 15, 2026](2026/03/26_03_15.md) · [Nov 22, 2026](2026/11/26_11_22.md) |
 | Parametric motion, speed and vertical tangents | BC | [Dec 20, 2026](2026/12/26_12_20.md) |
 
