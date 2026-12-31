@@ -15,7 +15,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | 5 | [Analyzing functions](#5-analyzing-functions) | 69 |
 | 6 | [Integration and accumulation](#6-integration-and-accumulation) | 136 |
 | 7 | [Differential equations](#7-differential-equations) | 53 |
-| 8 | [Applications of integration](#8-applications-of-integration) | 72 |
+| 8 | [Applications of integration](#8-applications-of-integration) | 73 |
 | 9 | [Parametric curves, vectors and polar coordinates](#9-parametric-curves-vectors-and-polar-coordinates) | 86 |
 | 10 | [Infinite sequences and series](#10-infinite-sequences-and-series) | 115 |
 
@@ -286,7 +286,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | Topic | Course | Practice dates |
 |:--|:--|:--|
 | Distance versus displacement | AB | [Apr 4, 2025](2025/04/25_04_04.md) · [Jul 24, 2025](2025/07/25_07_24.md) · [Mar 27, 2026](2026/03/26_03_27.md) · [Jul 12, 2026](2026/07/26_07_12.md) |
-| Average velocity and speed | AB | [Jun 22, 2025](2025/06/25_06_22.md) · [Sep 2, 2025](2025/09/25_09_02.md) · [Nov 28, 2025](2025/11/25_11_28.md) · [Apr 28, 2026](2026/04/26_04_28.md) |
+| Average velocity and speed | AB | [Jun 22, 2025](2025/06/25_06_22.md) · [Sep 2, 2025](2025/09/25_09_02.md) · [Nov 28, 2025](2025/11/25_11_28.md) · [Apr 28, 2026](2026/04/26_04_28.md) · [Dec 31, 2026](2026/12/26_12_31.md) |
 | Position from acceleration | AB | [May 29, 2025](2025/05/25_05_29.md) · [Aug 10, 2025](2025/08/25_08_10.md) · [Dec 24, 2025](2025/12/25_12_24.md) · [May 6, 2026](2026/05/26_05_06.md) · [Sep 14, 2026](2026/09/26_09_14.md) |
 | Stopping distance | AB | [Feb 16, 2026](2026/02/26_02_16.md) |
 | Midnight countdown | AB | [Dec 31, 2025](2025/12/25_12_31.md) |
