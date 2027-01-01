@@ -1,6 +1,6 @@
 # December 2026 · Daily Quest
 
-← [November](../11/README.md)  ·  [Archive](../../README.md#archive)  ·  [Practice by topic](../../topics.md)
+← [November](../11/README.md)  ·  [Archive](../../README.md#archive)  ·  [Practice by topic](../../topics.md)  ·  [January](../../2027/01/README.md) →
 
 Choose a **date** to practise with the solution hidden, or select a question or solution to open the image.
 
@@ -38,4 +38,4 @@ Choose a **date** to practise with the solution hidden, or select a question or 
 | [Dec 28](26_12_28.md) | BC | Alternating series error bound | [Free response](26_12_28_question.png) | [View solution](26_12_28_solution.png) |
 | [Dec 29](26_12_29.md) | AB | Inverse functions and the chain rule | [Multiple choice](26_12_29_question.png) | [View solution](26_12_29_solution.png) |
 | [Dec 30](26_12_30.md) | BC | Area and maximum vertical chord of a parametric loop | [Free response](26_12_30_question.png) | [View solution](26_12_30_solution.png) |
-| [Dec 31](26_12_31.md) | AB | **New Year’s Eve** · Average speed during the countdown | [Multiple choice](26_12_31_question.png) | Due Jan 1, 2027 |
+| [Dec 31](26_12_31.md) | AB | **New Year’s Eve** · Average speed during the countdown | [Multiple choice](26_12_31_question.png) | [View solution](26_12_31_solution.png) |

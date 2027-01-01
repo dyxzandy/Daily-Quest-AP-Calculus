@@ -17,7 +17,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | 7 | [Differential equations](#7-differential-equations) | 53 |
 | 8 | [Applications of integration](#8-applications-of-integration) | 73 |
 | 9 | [Parametric curves, vectors and polar coordinates](#9-parametric-curves-vectors-and-polar-coordinates) | 86 |
-| 10 | [Infinite sequences and series](#10-infinite-sequences-and-series) | 115 |
+| 10 | [Infinite sequences and series](#10-infinite-sequences-and-series) | 116 |
 
 ## 1. Limits and continuity
 
@@ -409,7 +409,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | Power series endpoints | BC | [Feb 9, 2025](2025/02/25_02_09.md) · [Feb 9, 2026](2026/02/26_02_09.md) · [Aug 17, 2026](2026/08/26_08_17.md) · [Sep 8, 2026](2026/09/26_09_08.md) |
 | Taylor series and interval of convergence | BC | [Dec 22, 2026](2026/12/26_12_22.md) |
 | Power series transformations | BC | [May 1, 2025](2025/05/25_05_01.md) · [Jan 25, 2026](2026/01/26_01_25.md) · [Jul 27, 2026](2026/07/26_07_27.md) |
-| Differentiating a series | BC | [Jun 8, 2025](2025/06/25_06_08.md) · [Oct 19, 2025](2025/10/25_10_19.md) · [Aug 10, 2026](2026/08/26_08_10.md) · [Nov 16, 2026](2026/11/26_11_16.md) |
+| Differentiating a series | BC | [Jun 8, 2025](2025/06/25_06_08.md) · [Oct 19, 2025](2025/10/25_10_19.md) · [Aug 10, 2026](2026/08/26_08_10.md) · [Nov 16, 2026](2026/11/26_11_16.md) · [Jan 1, 2027](2027/01/27_01_01.md) |
 | Power series integration | BC | [Apr 13, 2025](2025/04/25_04_13.md) · [Sep 23, 2025](2025/09/25_09_23.md) · [Mar 3, 2026](2026/03/26_03_03.md) · [Oct 25, 2026](2026/10/26_10_25.md) |
 
 ### Taylor and Maclaurin series
