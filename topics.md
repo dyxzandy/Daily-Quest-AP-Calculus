@@ -12,7 +12,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 | 2 | [Derivative fundamentals](#2-derivative-fundamentals) | 49 |
 | 3 | [Composite, implicit and inverse functions](#3-composite-implicit-and-inverse-functions) | 44 |
 | 4 | [Derivatives in context](#4-derivatives-in-context) | 44 |
-| 5 | [Analyzing functions](#5-analyzing-functions) | 69 |
+| 5 | [Analyzing functions](#5-analyzing-functions) | 70 |
 | 6 | [Integration and accumulation](#6-integration-and-accumulation) | 136 |
 | 7 | [Differential equations](#7-differential-equations) | 53 |
 | 8 | [Applications of integration](#8-applications-of-integration) | 73 |
@@ -141,7 +141,7 @@ Choose a unit, then select a date to open a question. Expand the worked solution
 
 | Topic | Course | Practice dates |
 |:--|:--|:--|
-| Mean Value Theorem | AB | [Jun 18, 2025](2025/06/25_06_18.md) · [Jan 8, 2026](2026/01/26_01_08.md) · [May 1, 2026](2026/05/26_05_01.md) · [Oct 29, 2026](2026/10/26_10_29.md) |
+| Mean Value Theorem | AB | [Jun 18, 2025](2025/06/25_06_18.md) · [Jan 8, 2026](2026/01/26_01_08.md) · [May 1, 2026](2026/05/26_05_01.md) · [Oct 29, 2026](2026/10/26_10_29.md) · [Jan 2, 2027](2027/01/27_01_02.md) |
 | Mean Value Theorem on an interval | AB | [Mar 22, 2025](2025/03/25_03_22.md) · [May 24, 2025](2025/05/25_05_24.md) · [Oct 23, 2025](2025/10/25_10_23.md) · [Dec 27, 2025](2025/12/25_12_27.md) · [Mar 7, 2026](2026/03/26_03_07.md) · [Aug 15, 2026](2026/08/26_08_15.md) · [Oct 17, 2026](2026/10/26_10_17.md) |
 | Theorem hypotheses | AB | [Jul 14, 2025](2025/07/25_07_14.md) · [Feb 11, 2026](2026/02/26_02_11.md) · [Aug 26, 2026](2026/08/26_08_26.md) |
 | Comparing two slopes | AB | [Apr 5, 2025](2025/04/25_04_05.md) · [Jun 14, 2025](2025/06/25_06_14.md) · [Aug 15, 2025](2025/08/25_08_15.md) · [Jan 17, 2026](2026/01/26_01_17.md) · [Mar 28, 2026](2026/03/26_03_28.md) · [Jun 6, 2026](2026/06/26_06_06.md) · [Nov 7, 2026](2026/11/26_11_07.md) |

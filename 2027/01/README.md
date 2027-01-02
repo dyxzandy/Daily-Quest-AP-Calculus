@@ -6,4 +6,5 @@ Choose a **date** to practise with the solution hidden, or select a question or 
 
 | Date | Course | Topic | Question | Solution |
 |:--|:--|:--|:--|:--|
-| [Jan 1](27_01_01.md) | BC | **New Year’s Day** · Differentiating a geometric series | [Free response](27_01_01_question.png) | Due Jan 2 |
+| [Jan 1](27_01_01.md) | BC | **New Year’s Day** · Differentiating a geometric series | [Free response](27_01_01_question.png) | [View solution](27_01_01_solution.png) |
+| [Jan 2](27_01_02.md) | AB | Tangent slopes and the Mean Value Theorem | [Multiple choice](27_01_02_question.png) | Due Jan 3 |
